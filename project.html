@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drink Finder</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="hero">
+      <p class="eyebrow">YOUR NEXT FAVORITE, FOUND</p>
+      <h1>A little more spirited.</h1>
+      <p class="hero-copy">Find a drink for every kind of evening.</p>
+      <form id="search-form" role="search">
+        <input id="search-input" type="search" placeholder="Try “Margarita” or “Mojito”" aria-label="Drink name">
+        <button type="submit">Find a drink</button>
+      </form>
+    </div>
+  </header>
+
+  <main>
+    <section aria-label="Drinks">
+      <h2 class="section-title">Explore the menu</h2>
+      <p id="message" aria-live="polite"></p>
+      <div id="drinks"></div>
+    </section>
+
+    <aside class="cart-panel">
+      <h2>Your cocktail list <span id="count">0</span></h2>
+      <table>
+        <thead><tr><th scope="col">#</th><th scope="col">Image</th><th scope="col">Name</th></tr></thead>
+        <tbody id="group"></tbody>
+      </table>
+      <p class="cart-note">Save up to 7 drinks to come back to.</p>
+    </aside>
+  </main>
+
+  <dialog id="modal">
+    <div id="modal-body"></div>
+    <button id="close">Close</button>
+  </dialog>
+
+  <script src="project.js"></script>
+</body>
+</html>
